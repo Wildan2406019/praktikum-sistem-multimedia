@@ -1,0 +1,37 @@
+[
+  {
+    "playlist": "output/output.m3u8",
+    "http": 200,
+    "jumlah_uri": 4,
+    "resolusi_decode": "1280x720",
+    "decode": "OK"
+  },
+  {
+    "playlist": "hls_360p/playlist.m3u8",
+    "http": 200,
+    "jumlah_uri": 5,
+    "resolusi_decode": "640x360",
+    "decode": "OK"
+  },
+  {
+    "playlist": "hls_480p/playlist.m3u8",
+    "http": 200,
+    "jumlah_uri": 5,
+    "resolusi_decode": "854x480",
+    "decode": "OK"
+  },
+  {
+    "playlist": "hls_720p/playlist.m3u8",
+    "http": 200,
+    "jumlah_uri": 5,
+    "resolusi_decode": "1280x720",
+    "decode": "OK"
+  },
+  {
+    "playlist": "master.m3u8",
+    "http": 200,
+    "jumlah_uri": 3,
+    "resolusi_decode": "640x360",
+    "decode": "OK"
+  }
+]

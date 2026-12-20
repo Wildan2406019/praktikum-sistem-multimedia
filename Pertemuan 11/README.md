@@ -2,6 +2,12 @@
 
 Wildan Sonhajul Mukarom (2406019) — Informatika A, Institut Teknologi Garut.
 
+## Unduh hasil
+
+Unduh [HLS_Pertemuan_11_Lengkap.zip](HLS_Pertemuan_11_Lengkap.zip), lalu ekstrak seluruh isinya ke satu folder sebelum menjalankan server. Arsip memuat seluruh 19 file segmen .ts, 5 playlist .m3u8, input, skrip, serta log pengujian dalam struktur folder di bawah. File utama juga tersedia langsung di repository.
+
+Laporan PDF dan ringkasan hasil uji HTTP tersedia di folder ini.
+
 ## Struktur
 - `input.mp4`: video sumber 30 detik, 1280 × 720, H.264/AAC dari https://lorem.space/sample-video/sample-30s-720p.mp4.
 - `output/`: hasil segmentasi awal, empat segmen 8,33 + 8,33 + 8,33 + 5 detik.
