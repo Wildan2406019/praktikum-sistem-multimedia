@@ -1,0 +1,3 @@
+kondisi,input_bitrate_kbps,demuxed_bitrate_kbps,decoded_frames,displayed_frames,lost_frames,startup_s,rebuffer_s
+normal,,,,,,,
+terbatas,,,,,,,

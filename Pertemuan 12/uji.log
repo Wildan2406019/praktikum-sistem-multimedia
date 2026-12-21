@@ -1,0 +1,34 @@
+{'kondisi': 'normal', 'segmen': 1, 'resolusi': 480, 'durasi_s': 6.0, 'byte': 1143040, 'latency_ms': 22.205, 'unduh_s': 1.1825, 'throughput_kbps': 7733.33, 'bitrate_media_kbps': 1524.05, 'buffer_s': 6.0, 'rebuffer_s': 0}
+{'kondisi': 'normal', 'segmen': 2, 'resolusi': 720, 'durasi_s': 6.0, 'byte': 2127032, 'latency_ms': 21.44, 'unduh_s': 2.1763, 'throughput_kbps': 7818.78, 'bitrate_media_kbps': 2836.04, 'buffer_s': 9.8237, 'rebuffer_s': 0}
+{'kondisi': 'normal', 'segmen': 3, 'resolusi': 720, 'durasi_s': 6.0, 'byte': 2065744, 'latency_ms': 21.372, 'unduh_s': 2.1129, 'throughput_kbps': 7821.54, 'bitrate_media_kbps': 2754.33, 'buffer_s': 13.7108, 'rebuffer_s': 0}
+{'kondisi': 'normal', 'segmen': 4, 'resolusi': 720, 'durasi_s': 6.0, 'byte': 2026452, 'latency_ms': 21.537, 'unduh_s': 2.0801, 'throughput_kbps': 7793.73, 'bitrate_media_kbps': 2701.94, 'buffer_s': 17.6307, 'rebuffer_s': 0}
+{'kondisi': 'normal', 'segmen': 5, 'resolusi': 720, 'durasi_s': 6.0, 'byte': 1954824, 'latency_ms': 21.239, 'unduh_s': 2.0101, 'throughput_kbps': 7780.05, 'bitrate_media_kbps': 2606.43, 'buffer_s': 21.6206, 'rebuffer_s': 0}
+{'kondisi': 'terbatas', 'segmen': 1, 'resolusi': 480, 'durasi_s': 6.0, 'byte': 1143040, 'latency_ms': 123.974, 'unduh_s': 7.7688, 'throughput_kbps': 1177.06, 'bitrate_media_kbps': 1524.05, 'buffer_s': 6.0, 'rebuffer_s': 0}
+{'kondisi': 'terbatas', 'segmen': 2, 'resolusi': 360, 'durasi_s': 6.0, 'byte': 714400, 'latency_ms': 121.959, 'unduh_s': 4.9008, 'throughput_kbps': 1166.19, 'bitrate_media_kbps': 952.53, 'buffer_s': 7.0992, 'rebuffer_s': 0}
+{'kondisi': 'terbatas', 'segmen': 3, 'resolusi': 360, 'durasi_s': 6.0, 'byte': 730944, 'latency_ms': 121.411, 'unduh_s': 5.0068, 'throughput_kbps': 1167.93, 'bitrate_media_kbps': 974.59, 'buffer_s': 8.0925, 'rebuffer_s': 0}
+{'kondisi': 'terbatas', 'segmen': 4, 'resolusi': 360, 'durasi_s': 6.0, 'byte': 708196, 'latency_ms': 121.614, 'unduh_s': 4.8573, 'throughput_kbps': 1166.4, 'bitrate_media_kbps': 944.26, 'buffer_s': 9.2352, 'rebuffer_s': 0}
+{'kondisi': 'terbatas', 'segmen': 5, 'resolusi': 360, 'durasi_s': 6.0, 'byte': 720228, 'latency_ms': 121.984, 'unduh_s': 4.9355, 'throughput_kbps': 1167.43, 'bitrate_media_kbps': 960.3, 'buffer_s': 10.2997, 'rebuffer_s': 0}
+[
+  {
+    "kondisi": "normal",
+    "bandwidth_limit_kbps": 8000.0,
+    "latency_ms": 21.56,
+    "bitrate_media_kbps": 2484.56,
+    "throughput_kbps": 7795.18,
+    "jitter_chunk_ms": 0.27,
+    "startup_s": 1.1825,
+    "rebuffer_s": 0,
+    "urutan_resolusi": "480p > 720p > 720p > 720p > 720p"
+  },
+  {
+    "kondisi": "terbatas",
+    "bandwidth_limit_kbps": 1200.0,
+    "latency_ms": 122.19,
+    "bitrate_media_kbps": 1071.15,
+    "throughput_kbps": 1169.84,
+    "jitter_chunk_ms": 2.058,
+    "startup_s": 7.7688,
+    "rebuffer_s": 0,
+    "urutan_resolusi": "480p > 360p > 360p > 360p > 360p"
+  }
+]
